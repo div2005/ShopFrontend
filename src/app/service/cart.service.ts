@@ -65,14 +65,7 @@ export class CartService {
 
   hasItems(): boolean {
     const cart = this.getCart();
-    if (cart == null) return false
-    let i = 0
-    Object.keys(cart).forEach(id => {
-      if (cart[Number (id)] == 0 || cart[Number (id)] == null) i++
-    } )
-
-    return i != Object.keys(cart).length;
-
+    return Object.keys(cart).length > 0;
   }
 
   setToCart(itemId: number, amount: number) {
