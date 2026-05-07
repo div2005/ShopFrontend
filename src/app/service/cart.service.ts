@@ -35,8 +35,8 @@ export class CartService {
   removeOneFromCart(itemId: number): void {
     const cart = this.getCart();
     if (cart[itemId] == null) return
-    if (cart[itemId] == 1) delete cart[itemId]
-    cart[itemId]--
+    if (cart[itemId] <= 1) delete cart[itemId]
+    else cart[itemId]--
     this.saveCart(cart);
   }
 
