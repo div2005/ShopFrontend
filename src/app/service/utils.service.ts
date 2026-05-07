@@ -8,6 +8,6 @@ export class UtilsService {
 
   handleImageError(event: Event): void {
     const imageElement = event.target as HTMLImageElement;
-    imageElement.src = './assets/images/stock-pizza.jpg';
+    imageElement.src = './assets/images/placeholder.png';
   }
 }
