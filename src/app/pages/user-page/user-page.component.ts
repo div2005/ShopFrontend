@@ -7,9 +7,10 @@ import {UserEditDialogComponent} from "../../components/user-edit-dialog/user-ed
 import {MatDialog} from "@angular/material/dialog";
 
 @Component({
-  selector: 'app-users-page',
-  templateUrl: './user-page.component.html',
-  styleUrl: './user-page.component.scss'
+    selector: 'app-users-page',
+    templateUrl: './user-page.component.html',
+    styleUrl: './user-page.component.scss',
+    standalone: false
 })
 export class UserPageComponent {
   userDTO: null | UserDTO = null

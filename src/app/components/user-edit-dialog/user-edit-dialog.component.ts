@@ -10,7 +10,8 @@ import {MatSnackBar} from "@angular/material/snack-bar";
 @Component({
     selector: 'app-user-edit-dialog',
     templateUrl: './user-edit-dialog.component.html',
-    styleUrl: './user-edit-dialog.component.scss'
+    styleUrl: './user-edit-dialog.component.scss',
+    standalone: false
 })
 export class UserEditDialogComponent {
     userDTO: null | UserDTO = null

@@ -11,9 +11,10 @@ import {ItemUserDialogComponent} from "../../components/item-user-dialog/item-us
 import {UtilsService} from "../../service/utils.service";
 
 @Component({
-  selector: 'app-item-admin-page',
-  templateUrl: './item-admin-page.component.html',
-  styleUrls: ['./item-admin-page.component.scss']
+    selector: 'app-item-admin-page',
+    templateUrl: './item-admin-page.component.html',
+    styleUrls: ['./item-admin-page.component.scss'],
+    standalone: false
 })
 export class ItemAdminPageComponent {
 

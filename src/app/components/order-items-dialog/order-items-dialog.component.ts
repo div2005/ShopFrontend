@@ -7,7 +7,8 @@ import {UtilsService} from "../../service/utils.service";
 @Component({
     selector: 'order-items-page',
     templateUrl: './order-items-dialog.component.html',
-    styleUrl: './order-items-dialog.component.scss'
+    styleUrl: './order-items-dialog.component.scss',
+    standalone: false
 })
 export class OrderItemsDialogComponent {
     dataSource: OrderItem[] = []

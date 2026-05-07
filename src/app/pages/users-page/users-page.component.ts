@@ -9,9 +9,10 @@ import {MatSort} from "@angular/material/sort";
 import {MatSnackBar} from "@angular/material/snack-bar";
 
 @Component({
-  selector: 'app-users-page',
-  templateUrl: './users-page.component.html',
-  styleUrl: './users-page.component.scss'
+    selector: 'app-users-page',
+    templateUrl: './users-page.component.html',
+    styleUrl: './users-page.component.scss',
+    standalone: false
 })
 export class UsersPageComponent {
   displayedColumns: string[] = ['uuid', 'username', 'firstName', 'secondName', 'email', 'editButtons'];

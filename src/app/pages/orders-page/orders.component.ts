@@ -12,9 +12,10 @@ import {OrderEditDialogComponent} from "../../components/order-edit-dialog/order
 import {OrderItemsDialogComponent} from "../../components/order-items-dialog/order-items-dialog.component";
 
 @Component({
-  selector: 'orders-page',
-  templateUrl: './orders.component.html',
-  styleUrls: ['./orders.component.scss']
+    selector: 'orders-page',
+    templateUrl: './orders.component.html',
+    styleUrls: ['./orders.component.scss'],
+    standalone: false
 })
 export class OrdersComponent {
   displayedColumns: string[] = ['uuid', 'purchaseDate', 'status', 'firstName', 'phone', 'city', 'totalPrice', 'editButtons'];

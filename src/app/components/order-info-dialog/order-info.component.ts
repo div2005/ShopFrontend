@@ -9,9 +9,10 @@ import {FormControl, FormGroup} from "@angular/forms";
 import OrderDTO, {CreateOrderRequest, StatusType} from "../../model/order-dto";
 
 @Component({
-  selector: 'app-order-info',
-  templateUrl: './order-info.component.html',
-  styleUrls: ['./order-info.component.scss']
+    selector: 'app-order-info',
+    templateUrl: './order-info.component.html',
+    styleUrls: ['./order-info.component.scss'],
+    standalone: false
 })
 export class OrderInfoDialogComponent {
 

@@ -10,7 +10,8 @@ import {OrderService} from "../../service/order.service";
 @Component({
     selector: 'order-edit-page',
     templateUrl: './order-edit-dialog.component.html',
-    styleUrl: './order-edit-dialog.component.scss'
+    styleUrl: './order-edit-dialog.component.scss',
+    standalone: false
 })
 export class OrderEditDialogComponent {
     orderDTO: null | OrderDTO = null

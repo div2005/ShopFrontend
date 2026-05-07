@@ -6,9 +6,10 @@ import {MatSnackBar} from "@angular/material/snack-bar";
 import ItemDTO from "../../model/item-dto";
 
 @Component({
-  selector: 'app-item-add-edit-dialog',
-  templateUrl: './item-add-edit-dialog.component.html',
-  styleUrls: ['./item-add-edit-dialog.component.scss']
+    selector: 'app-item-add-edit-dialog',
+    templateUrl: './item-add-edit-dialog.component.html',
+    styleUrls: ['./item-add-edit-dialog.component.scss'],
+    standalone: false
 })
 export class ItemAddEditDialogComponent implements OnInit {
 

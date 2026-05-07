@@ -9,9 +9,10 @@ import {FormControl, FormGroup} from "@angular/forms";
 import OrderDTO, {CreateOrderRequest, StatusType} from "../../model/order-dto";
 
 @Component({
-  selector: 'app-cart-dialog',
-  templateUrl: './cart-dialog.component.html',
-  styleUrls: ['./cart-dialog.component.scss']
+    selector: 'app-cart-dialog',
+    templateUrl: './cart-dialog.component.html',
+    styleUrls: ['./cart-dialog.component.scss'],
+    standalone: false
 })
 export class CartDialogComponent {
 

@@ -7,9 +7,10 @@ import {CartService} from "../../service/cart.service";
 import {UtilsService} from "../../service/utils.service";
 
 @Component({
-  selector: 'app-item-menu',
-  templateUrl: './item-menu.component.html',
-  styleUrls: ['./item-menu.component.scss']
+    selector: 'app-item-menu',
+    templateUrl: './item-menu.component.html',
+    styleUrls: ['./item-menu.component.scss'],
+    standalone: false
 })
 export class ItemMenuComponent {
 
